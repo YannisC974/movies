@@ -1,0 +1,17 @@
+{
+  "name": "Mes films",
+  "short_name": "Mes films",
+  "description": "Les films que j'ai vus, placés sur la frise des époques qu'ils racontent.",
+  "lang": "fr",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f3f5f5",
+  "theme_color": "#f3f5f5",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
